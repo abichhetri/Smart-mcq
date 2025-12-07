@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="SmartMCQ - Learn, Practice & Excel in Mathematics"
+    />
+    <title>SmartMCQ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0KOVEMmg9ikOAiqRT5t+3LHZTwZmFV+b/sCEYzRacZgrPNHQGekrV" crossorigin="anonymous">
+    <style>
+      @keyframes float {
+        0% { transform: translateY(0px) translateX(0px) rotate(0deg); }
+        50% { transform: translateY(-25px) translateX(20px) rotate(5deg); }
+        100% { transform: translateY(0px) translateX(0px) rotate(0deg); }
+      }
+      @keyframes float-reverse {
+        0% { transform: translateY(0px) translateX(0px) rotate(0deg); }
+        50% { transform: translateY(25px) translateX(-20px) rotate(-5deg); }
+        100% { transform: translateY(0px) translateX(0px) rotate(0deg); }
+      }
+      @keyframes fade-in-up {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes jiggle {
+        0%, 100% { transform: translateY(0) rotate(0); }
+        25% { transform: translateY(-3px) rotate(-4deg); }
+        50% { transform: translateY(0) rotate(0); }
+        75% { transform: translateY(-3px) rotate(4deg); }
+      }
+
+      .animate-fade-in-up {
+        animation: fade-in-up 0.8s ease-out forwards;
+      }
+      .animate-jiggle {
+        animation: jiggle 0.4s ease-in-out infinite;
+      }
+      .animation-delay-300 { animation-delay: 300ms; }
+      .animation-delay-400 { animation-delay: 400ms; }
+      .animation-delay-500 { animation-delay: 500ms; }
+      .animation-delay-600 { animation-delay: 600ms; }
+      .animation-delay-700 { animation-delay: 700ms; }
+      .animation-delay-800 { animation-delay: 800ms; }
+      .animation-delay-900 { animation-delay: 900ms; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <!-- KaTeX JS -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURPl3sdCuPysvW6PjVSCyaVwVUSjxWNSkM8piokpS/vVT1QNPSRDRg" crossorigin="anonymous"></script>
+  </body>
+</html>
